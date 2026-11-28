@@ -1,0 +1,9 @@
+earthengine-api
+numpy
+matplotlib
+pillow
+shapely
+pyproj
+ipykernel
+nbformat
+nbconvert

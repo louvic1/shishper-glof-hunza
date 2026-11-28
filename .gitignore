@@ -1,0 +1,22 @@
+# Rasters : jamais dans git, on les régénère avec carte_glof_shishper.ipynb
+*.tif
+*.tif.aux.xml
+*.aux.xml
+
+# Images de travail (les figures du README sont dans docs/figures/)
+apercus/
+carte_glof_shishper_300ppp.png
+
+# Fichiers temporaires de GeoPackage et de QGIS
+*.gpkg-shm
+*.gpkg-wal
+*.qgz~
+*.qgs~
+
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
